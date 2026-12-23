@@ -1,0 +1,45 @@
+{
+ "bare_si": 60.98998451302121,
+ "film1": {
+  "fom": 3.870938609552509,
+  "worst": 17.164281852609317,
+  "stack": "SiN 50"
+ },
+ "film2": {
+  "fom": 3.8851021840127564,
+  "worst": 14.864297548669045,
+  "stack": "SiN 51 / SiO2 2"
+ },
+ "film3": {
+  "fom": 1.4123141239365613,
+  "worst": 3.4083467615110683,
+  "stack": "SiN 54 / SiO2 19 / SiN 5"
+ },
+ "grid16": {
+  "fom": 0.6836521664303696,
+  "worst": 2.297068793793053,
+  "stack": "SiN 15 / SiO2 20 / SiN 25 / SiO2 5 / SiN 5 / SiO2 5 / SiN 5"
+ },
+ "sin_sensitivity": {
+  "n-0.1 k+0": {
+   "same_stack": 1.2402492437317534,
+   "new_best": 0.9147206446969496,
+   "new_stack": "SiN 20 / SiO2 10 / SiN 25 / SiO2 5 / SiN 5 / SiO2 10 / SiN 5"
+  },
+  "n+0.1 k+0": {
+   "same_stack": 0.7048241280734621,
+   "new_best": 0.7048241280734621,
+   "new_stack": "SiN 15 / SiO2 20 / SiN 25 / SiO2 5 / SiN 5 / SiO2 5 / SiN 5"
+  },
+  "n+0 k-0.08": {
+   "same_stack": 2.0280848967215763,
+   "new_best": 1.981871298451176,
+   "new_stack": "SiN 15 / SiO2 25 / SiN 20 / SiO2 10 / SiN 10"
+  },
+  "n+0 k+0.08": {
+   "same_stack": 0.4768968661490537,
+   "new_best": 0.34393147004311636,
+   "new_stack": "SiN 15 / SiO2 10 / SiN 5 / SiO2 5 / SiN 20 / SiO2 5 / SiN 5 / SiO2 10 / SiN 5"
+  }
+ }
+}

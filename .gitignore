@@ -10,3 +10,4 @@ Thumbs.db
 
 # 배포본은 PDF까지 모두 올립니다
 !public/**
+__pycache__/
