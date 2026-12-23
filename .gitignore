@@ -1,0 +1,12 @@
+# 개인 백업 파일과 유료 자료는 올리지 않습니다
+private/
+*-pack.json
+*-backup-*.json
+*.pdf
+*.xlsx
+.DS_Store
+Thumbs.db
+.claude/
+
+# 배포본은 PDF까지 모두 올립니다
+!public/**
